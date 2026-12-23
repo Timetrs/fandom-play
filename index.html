@@ -1,1 +1,194 @@
 
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FANDOM PLAY</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff8f7;
+      color: #55454c;
+    }
+
+    header {
+      background: white;
+      padding: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px #0000000a;
+    }
+
+    .logo {
+      color: #e987a8;
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #765d68;
+      text-decoration: none;
+      margin-left: 12px;
+      font-size: 14px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 65px 20px;
+      background: linear-gradient(135deg, #ffe2eb, #fff1df);
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      color: #d96f96;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 17px;
+    }
+
+    .hero button {
+      background: #e987a8;
+      color: white;
+      border: none;
+      padding: 13px 28px;
+      border-radius: 25px;
+      font-size: 16px;
+      margin-top: 15px;
+      cursor: pointer;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px 18px;
+    }
+
+    h2 {
+      color: #d97899;
+      text-align: center;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+      margin-top: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px 15px;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 3px 15px #0000000a;
+    }
+
+    .card .emoji {
+      font-size: 38px;
+    }
+
+    .card h3 {
+      color: #d97899;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #987e89;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 5px;
+      }
+
+      .hero h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🌸 FANDOM PLAY</div>
+  <nav>
+    <a href="#home">หน้าแรก</a>
+    <a href="#games">เกม</a>
+    <a href="#community">ชุมชน</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>ยินดีต้อนรับสู่ FANDOM PLAY</h1>
+  <p>พื้นที่แห่งความสุขของแฟนคลับซีรีส์วายไทย 💗</p>
+  <p>เล่นเกม สะสมการ์ด พูดคุย และสนุกไปด้วยกัน</p>
+  <button onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">
+    เริ่มสนุกกันเลย
+  </button>
+</section>
+
+<main>
+  <h2>✨ โลกแห่งความสนุกของแฟนคลับ ✨</h2>
+
+  <div class="cards" id="games">
+    <div class="card">
+      <div class="emoji">🎮</div>
+      <h3>เกมแฟนคลับ</h3>
+      <p>ทายชื่อซีรีส์และตอบคำถามสุดสนุก</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🎬</div>
+      <h3>ซีรีส์วายไทย</h3>
+      <p>สำรวจโลกของซีรีส์วายจากทุกค่าย</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">💖</div>
+      <h3>นักแสดงและคู่จิ้น</h3>
+      <p>พบกับนักแสดงและคู่ที่คุณชื่นชอบ</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🃏</div>
+      <h3>คลังสะสมการ์ด</h3>
+      <p>สะสมการ์ดแฟนคลับในคอลเลกชันของคุณ</p>
+    </div>
+
+    <div class="card" id="community">
+      <div class="emoji">💬</div>
+      <h3>คอมมูนิตี้</h3>
+      <p>พูดคุยและแบ่งปันความชอบกับเพื่อน ๆ</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🏆</div>
+      <h3>อันดับแฟนคลับ</h3>
+      <p>สะสมคะแนนและไต่อันดับไปด้วยกัน</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  © 2026 FANDOM PLAY | พื้นที่ของคนรักซีรีส์วายไทย 💗
+</footer>
+
+</body>
+</html>
+
